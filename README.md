@@ -372,8 +372,6 @@ Connection to aimxen.xyz closed.
 
 ```
 
-**BUILT WITH CURIOSITY. ENGINEERED WITH PURPOSE.**
-
 <sub>© DEVRANDO · INDEPENDENT DEVELOPER</sub>
 
 </div>
