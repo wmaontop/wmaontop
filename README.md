@@ -318,12 +318,6 @@ Creator suite development project.
 
 ## Development activity
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=wmaontop&show_icons=true&hide_border=true&bg_color=0a0a0f&title_color=ffffff&text_color=999999&icon_color=8B70FF&rank_icon=github" />
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wmaontop&layout=compact&hide_border=true&bg_color=0a0a0f&title_color=ffffff&text_color=999999" />
-
 <br/><br/>
 
 <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=wmaontop&hide_border=true&background=0a0a0f&stroke=222222&ring=8B70FF&fire=8B70FF&currStreakLabel=ffffff&sideLabels=999999&dates=777777" />
