@@ -20,7 +20,7 @@
 
 INDEPENDENT DEVELOPER  ·  SOFTWARE ENGINEERING  ·  INFRASTRUCTURE
 
-devrando
+## devrando
 
 Building software. Engineering infrastructure. Shipping products.
 
