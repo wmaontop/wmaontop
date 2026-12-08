@@ -360,12 +360,6 @@ Have a project, an idea, or just want to talk? Find me here.
 
 <br/><br/>
 
-<a href="https://aimxen.xyz/status-widget">
-<img src="https://img.shields.io/badge/LIVE%20STATUS-CHECK%20AIMXEN-8B70FF?style=for-the-badge" />
-</a>
-
-<br/><br/>
-
 <img src="https://komarev.com/ghpvc/?username=wmaontop&style=flat-square&color=8B70FF&label=PROFILE+VIEWS" />
 
 <br/><br/>
