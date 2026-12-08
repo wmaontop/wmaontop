@@ -35,7 +35,7 @@ root@aimxen.xyz
 A little about me
 
 </div>
-`
+# `
 bash
 root@aimxen:~$ whoami
 devrando
