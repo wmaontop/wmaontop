@@ -6,14 +6,6 @@
 
 <br/><br/>
 
-<div align="center">
-  <img src="https://aimxen.xyz/status-widget.svg"
-       width="450"
-       alt="Live AIMXEN Status" />
-</div>
-
-<br/><br/>
-
 <a href="https://www.aimxen.xyz">
 <img src="https://img.shields.io/badge/WEBSITE-AIMXEN.XYZ-0a0a0f?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
