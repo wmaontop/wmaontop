@@ -10,7 +10,7 @@
 <a href="https://www.aimxen.xyz">
 <img src="https://img.shields.io/badge/AIMXEN.XYZ-8B70FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
-<a href="https://discord.gg/5QHwmPM53r">
+<a href="https://discord.gg/FwsPvdS4uD">
 <img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
 </a>
 <a href="https://github.com/wmaontop">
@@ -129,7 +129,7 @@ Website:  https://www.aimxen.xyz
 <a href="https://www.aimxen.xyz">
 <img src="https://img.shields.io/badge/VISIT-AIMXEN.XYZ-8B70FF?style=for-the-badge" />
 </a>
-<a href="https://discord.gg/5QHwmPM53r">
+<a href="https://discord.gg/FwsPvdS4uD">
 <img src="https://img.shields.io/badge/JOIN-COMMUNITY-5865F2?style=for-the-badge" />
 </a>
 
@@ -342,7 +342,7 @@ Have a project, an idea, or just want to talk? Find me here.
 <img src="https://img.shields.io/badge/DISCORD-@devrando-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
 </a>
 
-<a href="https://discord.gg/5QHwmPM53r">
+<a href="https://discord.gg/FwsPvdS4uD">
 <img src="https://img.shields.io/badge/COMMUNITY-JOIN%20SERVER-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
 </a>
 
