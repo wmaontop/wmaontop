@@ -18,11 +18,11 @@
 
 <br/><br/>
 
-INDEPENDENT DEVELOPER  ·  SOFTWARE ENGINEERING  ·  INFRASTRUCTURE
+INDEPENDENT DEVELOPER  ·  SOFTWARE  ·  INFRASTRUCTURE
 
-# `devrando`
+devrando
 
-Building software. Engineering infrastructure. Shipping products.
+Building software. Engineering systems. Shipping products.
 
 root@aimxen.xyz
 
@@ -44,13 +44,13 @@ root@aimxen:~$ role
 Independent Developer
 
 root@aimxen:~$ currently_building
-AIMXEN — Software Licensing Infrastructure
+AIMXEN — Software Licensing Platform
 
 root@aimxen:~$ interests
-Software Engineering
+Software Development
 Backend Development
 Web Development
-API Development
+API Engineering
 Infrastructure
 Self-hosting
 Automation
@@ -58,11 +58,9 @@ Automation
 root@aimxen:~$ _
 
 
-I'm an independent developer who enjoys building software, experimenting with infrastructure, and turning ideas into working products.
+I enjoy building software, experimenting with infrastructure, developing websites, and turning ideas into working products.
 
-My main focus is developing AIMXEN, a software licensing and authentication platform designed to help developers protect, manage, and distribute their applications without having to build an entire licensing backend themselves.
-
-I enjoy working across the stack, from backend architecture and APIs to frontend interfaces and infrastructure.
+Currently focused on developing AIMXEN, a software licensing and authentication platform designed to give developers the tools to protect, manage, and distribute their applications.
 
 <div align="center">
 
@@ -76,40 +74,44 @@ Featured project
 
 AIMXEN
 
-Licensing infrastructure for software teams.
+Licensing infrastructure built for developers.
+
+AIMXEN is a software licensing and authentication platform built to simplify application protection, license management, and customer administration.
+
+Instead of building your own licensing backend, developers can use AIMXEN to manage their applications, issue licenses, verify users, and control device activations.
+
+<br/>
+
+Platform features
 
 </div>
 
-AIMXEN is a software licensing and authentication platform that provides developers with the infrastructure needed to manage application access, license keys, customers, and device activations.
-
-Instead of building and maintaining your own licensing backend, AIMXEN provides the tools and API to handle it.
-
-Core features
 Feature	Description
-Application Management	Manage multiple applications with isolated credentials
-License Management	Generate, manage, expire, revoke and ban license keys
-Device Activation	HWID-based device activation and device limits
-Server-side Verification	Verify licenses through the AIMXEN API
-Customer Management	Track customers, activations and account activity
-Analytics	Monitor verifications, activations and API usage
-Discord Integration	Two Discord bots connected to the same backend
-Authentication	Application credentials and protected license sessions
-Developer infrastructure
-TypeScript and Fastify API
-PostgreSQL database
-Prisma ORM
-Redis-backed rate limiting
-Argon2id password hashing
-Short-lived license session tokens
-Getting started
+Application Management	Manage applications and their credentials
+License Management	Create, manage, revoke and ban license keys
+HWID Protection	Device-based activation and device limits
+License Verification	Server-side license verification through the API
+Customer Management	Manage customers and their license activity
+Analytics	Monitor usage, activations and verification activity
+Authentication	Secure application authentication
+Discord Integration	Integrated Discord bots and community functionality
 
-The free plan includes:
+<div align="center">
 
-2 applications
-100 licenses
-No credit card required
+Technology behind AIMXEN
 
-<a href="https://www.aimxen.xyz">Explore AIMXEN ↗</a> · <a href="https://www.aimxen.xyz">Create an account ↗</a> · <a href="https://discord.gg/5QHwmPM53r">Join the community ↗</a>
+<img src="https://skillicons.dev/icons?i=ts,nodejs,postgres,redis,prisma,docker" />
+
+<br/><br/>
+
+<a href="https://www.aimxen.xyz">
+<img src="https://img.shields.io/badge/EXPLORE-AIMXEN.XYZ-8B70FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://discord.gg/5QHwmPM53r">
+<img src="https://img.shields.io/badge/JOIN-DISCORD%20COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+</a>
+
+</div>
 
 <div align="center">
 
@@ -274,13 +276,17 @@ Languages
 
 <img src="https://skillicons.dev/icons?i=go,c,cpp,cs,python,js,ts,lua" />
 
-Web & backend development
+Web development & backend
 
-<img src="https://skillicons.dev/icons?i=nodejs,html,css,fastapi,postgres,redis,prisma" />
+<img src="https://skillicons.dev/icons?i=nodejs,html,css,fastapi" />
 
-Infrastructure & tools
+Databases & infrastructure
 
-<img src="https://skillicons.dev/icons?i=cloudflare,nginx,docker,linux,ubuntu,debian,windows,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=postgres,redis,prisma,cloudflare,nginx,docker" />
+
+Operating systems & tools
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,windows,git,github,vscode" />
 
 </div>
 
@@ -350,7 +356,7 @@ Find me around the internet
 
 <br/><br/>
 
-ENGINEERED WITH PURPOSE. BUILT WITH CURIOSITY.
+DESIGNED WITH PURPOSE. BUILT WITH CURIOSITY.
 
 <br/><br/>
 
