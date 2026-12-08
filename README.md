@@ -324,8 +324,6 @@ Creator suite development project.
 
 <br/><br/>
 
----
-
 <div align="center">
 
 <sub>06 / CONTACT</sub>
