@@ -324,12 +324,6 @@ Creator suite development project.
 
 <br/><br/>
 
-### Contribution activity
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=wmaontop&bg_color=0a0a0f&color=999999&line=8B70FF&point=ffffff&area=true&hide_border=true" />
-
-</div>
-
 ---
 
 <div align="center">
