@@ -35,7 +35,7 @@ root@aimxen.xyz
 A little about me
 
 </div>
-# `
+
 bash
 root@aimxen:~$ whoami
 devrando
@@ -61,7 +61,7 @@ root@aimxen:~$ _
 I enjoy building software, experimenting with infrastructure, developing websites, and turning ideas into working products.
 
 Currently focused on developing AIMXEN, a software licensing and authentication platform designed to give developers the tools to protect, manage, and distribute their applications.
-`
+
 <div align="center">
 
 02 / CURRENTLY BUILDING
